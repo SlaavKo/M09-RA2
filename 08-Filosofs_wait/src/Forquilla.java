@@ -1,10 +1,10 @@
 public class Forquilla {
-    private final int LLUIRE = -1;
+    public static final int LLIURE = -1;
     private int propietari;
     private int num;
 
     public Forquilla(int num) {
-        this.propietari = LLUIRE;
+        this.propietari = LLIURE;
         this.num = num;
     }
 
